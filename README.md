@@ -12,9 +12,9 @@ This will encourage all the passionate designers and developers to build the the
 
 | Name | Namespace | NuGet |
 | --- | --- | --- |
-| [Modern Business Theme](src/OrchardCoreContrib.Themes.ModernBusiness/README.md) | `OrchardCoreContrib.Themes.ModernBusiness` | [![NuGet](https://img.shields.io/nuget/v/OrchardCoreContrib.Themes.ModernBusiness.svg)](https://www.nuget.org/packages/OrchardCoreContrib.Themes.ModernBusiness) |
-| [Resume Theme](src/OrchardCoreContrib.Themes.Resume/README.md) | `OrchardCoreContrib.Themes.Resume` | [![NuGet](https://img.shields.io/nuget/v/OrchardCoreContrib.Themes.Resume.svg)](https://www.nuget.org/packages/OrchardCoreContrib.Themes.Resume) |
-| [Stylish Portfolio Theme](src/OrchardCoreContrib.Themes.StylishPortfolio/README.md) | `OrchardCoreContrib.Themes.StylishPortfolio` | [![NuGet](https://img.shields.io/nuget/v/OrchardCoreContrib.Themes.StylishPortfolio.svg)](https://www.nuget.org/packages/OrchardCoreContrib.Themes.StylishPortfolio) |
+| [Modern Business Theme](src/OrchardCoreContrib.Themes.ModernBusiness/README.md) | `OrchardCoreContrib.Themes.ModernBusiness` | ![NuGet](https://img.shields.io/nuget/v/OrchardCoreContrib.Themes.ModernBusiness) ![NuGet Downloads](https://img.shields.io/nuget/dt/OrchardCoreContrib.Themes.ModernBusiness) |
+| [Resume Theme](src/OrchardCoreContrib.Themes.Resume/README.md) | `OrchardCoreContrib.Themes.Resume` | ![NuGet](https://img.shields.io/nuget/v/OrchardCoreContrib.Themes.Resume) ![NuGet Downloads](https://img.shields.io/nuget/dt/OrchardCoreContrib.Themes.Resume) |
+| [Stylish Portfolio Theme](src/OrchardCoreContrib.Themes.StylishPortfolio/README.md) | `OrchardCoreContrib.Themes.StylishPortfolio` | ![NuGet](https://img.shields.io/nuget/v/OrchardCoreContrib.Themes.StylishPortfolio) ![NuGet Downloads](https://img.shields.io/nuget/dt/OrchardCoreContrib.Themes.StylishPortfolio) |
 
 ## How to add a Theme?
 
